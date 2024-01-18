@@ -1,4 +1,10 @@
-# FuriusFPV RacePIT (v1.x) and RacePIT mini (V2.x)
+---
+id: FF_RACEPIT
+---
+
+# FuriousFPV RacePIT
+
+Applies to RacePIT (v1.x)
 
 ## Features
 
@@ -34,7 +40,3 @@
 ## BoardLayout RacePIT
 
 ![RacePIT](images/FF_RacePIT.jpg)
-
-## BoardLayout RacePIT mini
-
-![RacePIT](images/FF_RacePIT_mini.jpg)
