@@ -1,0 +1,20 @@
+# Contribution Guide
+
+## Licence and Contributor Licence Agreement
+
+The content of betaflight.com is not open source. All rights are reserved, except for the content listed in [LICENSE.md](LICENSE.md).
+
+When you open a pull request, you agree to the [Contributor Licence Agreement](CLA.md) for all work in it, and for your earlier contributions to this repository. If your pull request includes work by other people, or work made with AI or other automated tools, you confirm that you have taken reasonable steps to ensure that you have the right to submit it. You keep the copyright in your contribution and can use it for any purpose. Betaflight gets a worldwide, perpetual and irrevocable licence to use, change, publish and sublicense it, under any licence that Betaflight selects.
+
+Do not copy content from other websites or documents unless you have the right to do so. Give the source and its licence in your pull request.
+
+## Checks
+
+To check your changes locally, read **[README.md](/README.md)**.
+
+## Docs
+
+For writing docs you should the MDX reference on the docusaurus page [MDX Reference](https://docusaurus.io/docs/markdown-features/react).
+This is a really powerful feature!
+
+You can look in the current docs for examples to get a idea of what can be done.

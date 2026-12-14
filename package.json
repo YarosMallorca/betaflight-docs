@@ -1,0 +1,23 @@
+{
+  "name": "betaflight-docs",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "npm run check:title-case && npm run check:file-names && npm run check:links && npm run check:signal-flow",
+    "check:title-case": "node tools/check_title_case.mjs",
+    "check:file-names": "node tools/check_file_names.mjs",
+    "check:links": "node tools/check_links.mjs",
+    "check:signal-flow": "node tools/signal-flow/check.mjs && node tools/signal-flow/fresh.mjs",
+    "signal-flow": "node tools/signal-flow/check.mjs && node tools/signal-flow/render.mjs",
+    "signal-flow:preview": "node tools/signal-flow/preview.mjs",
+    "pg-msp": "node tools/extract-pg-msp.js"
+  },
+  "devDependencies": {
+    "chalk": "^5.2.0",
+    "title-case": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=20.10"
+  }
+}
