@@ -5,10 +5,10 @@ This page lists all Parameter Groups (PGs) registered in Betaflight firmware mas
 For the full rules on PG design and versioning see [Parameter Groups](/docs/development/ParameterGroups).
 
 :::info
-This table is generated from firmware source by `scripts/extract-pg-msp.js`. To regenerate after a firmware update:
+This table is generated from firmware source by `tools/extract-pg-msp.js`. To regenerate after a firmware update:
 
 ```bash
-node scripts/extract-pg-msp.js --firmware-path <path-to-betaflight-repo>
+node tools/extract-pg-msp.js --firmware-path <path-to-betaflight-repo>
 ```
 
 :::

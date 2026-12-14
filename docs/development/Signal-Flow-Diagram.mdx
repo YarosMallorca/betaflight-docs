@@ -27,7 +27,7 @@ firmware source.
 
 The four SVGs (`signal-flow-{light,dark}.svg` and `signal-flow-overview-{light,dark}.svg`) are
 generated — do not edit them by hand. The diagram is defined as a plain-JavaScript
-model in [`tools/signal-flow/model.mjs`](https://github.com/betaflight/betaflight.com/blob/master/tools/signal-flow/model.mjs)
+model in [`tools/signal-flow/model.mjs`](https://github.com/betaflight/betaflight-docs/blob/master/tools/signal-flow/model.mjs)
 (blocks, lanes, groups, edges, junctions and CLI parameter callouts). `layout.mjs` computes the
 coordinates and orthogonal edge routes from it, and `npm run signal-flow` validates the geometry
 (`check.mjs`) and re-renders both themes (`render.mjs`). Because light and dark come from the same
@@ -39,7 +39,7 @@ and the pre-commit hook fail when the committed SVGs are out of date with the mo
 inlined by the `DiagramViewer` component (`src/components/DiagramViewer`), which hides the
 `data-layer="parameters"` group until the reader zooms in far enough to read it. The Simplified view
 is a second, hand-arranged model of the same loop, ten modules and no crossing lines, in
-[`tools/signal-flow/overview.mjs`](https://github.com/betaflight/betaflight.com/blob/master/tools/signal-flow/overview.mjs).
+[`tools/signal-flow/overview.mjs`](https://github.com/betaflight/betaflight-docs/blob/master/tools/signal-flow/overview.mjs).
 It uses the same layout engine, checks and renderer, and is written to
 `signal-flow-overview-{light,dark}.svg`. When a module changes in `model.mjs`, update its one-line
 summary there too.

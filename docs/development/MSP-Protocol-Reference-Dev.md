@@ -17,10 +17,10 @@ This page lists all MSP (MultiWii Serial Protocol) commands defined in Betafligh
 - MSP v2 framing is indicated by `MSP_V2_FRAME` (255) in a v1 stream
 
 :::info
-This page is generated from firmware source by `scripts/extract-pg-msp.js`. To regenerate after a firmware update:
+This page is generated from firmware source by `tools/extract-pg-msp.js`. To regenerate after a firmware update:
 
 ```bash
-node scripts/extract-pg-msp.js --firmware-path <path-to-betaflight-repo>
+node tools/extract-pg-msp.js --firmware-path <path-to-betaflight-repo>
 ```
 
 The summary table below lists all MSP codes. The **Command Parameters** section further down provides per-command payload field details (byte offsets, C types, min/max values) extracted from `msp.c` handler implementations.
