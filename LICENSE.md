@@ -2,7 +2,7 @@
 
 Copyright © 2018 to 2026 Betaflight LLC and its contributors. All rights reserved.
 
-This notice applies to the betaflight.com repository and to the betaflight.com website. It covers the documentation, blog posts, images, data and site code, unless a file or this notice says otherwise.
+This notice applies to this repository and to the documentation that betaflight.com publishes from it. It covers the documentation, images, data and scripts, unless a file or this notice says otherwise.
 
 ## What you can do
 
@@ -19,10 +19,6 @@ Each contributor keeps the copyright in their own contributions. Each contributo
 ### Content licensed under the GPL
 
 Some documentation came from the Betaflight firmware repository and the old Betaflight GitHub wiki. That content, and all changes to it, are licensed under the GNU General Public License version 3.0. [LICENSES/GPL-3.0-content.txt](LICENSES/GPL-3.0-content.txt) lists these files. The licence text is in [LICENSES/GPL-3.0.txt](LICENSES/GPL-3.0.txt).
-
-### Content licensed under the MIT licence
-
-The site is built with [Docusaurus](https://docusaurus.io/). Some site code came from Docusaurus, docusaurus-lunr-search or docusaurus-search-local. That code, and all changes to it, are licensed under the MIT licence of its source. [LICENSES/MIT-content.txt](LICENSES/MIT-content.txt) lists these files. The licence texts are in [LICENSES/MIT-Docusaurus.txt](LICENSES/MIT-Docusaurus.txt), [LICENSES/MIT-docusaurus-lunr-search.txt](LICENSES/MIT-docusaurus-lunr-search.txt) and [LICENSES/MIT-docusaurus-search-local.txt](LICENSES/MIT-docusaurus-search-local.txt). Each npm dependency keeps its own licence.
 
 ### Third-party material
 

@@ -1,18 +1,20 @@
 # Betaflight Contributor Licence Agreement
 
-Version 1.0
+Version 1.1
 
 Thank you for your contribution to betaflight.com. This agreement gives the terms of your contribution. Read it before you contribute.
 
-You agree to this agreement when you open a pull request, or submit a Contribution in another way. The agreement then applies to all your contributions to this repository, including contributions that you made before you agreed.
+You agree to this agreement when you open a pull request, or submit a Contribution in another way. The agreement then applies to all your contributions to the Repositories, including contributions that you made before you agreed.
 
 ## 1. Definitions
 
 **"Betaflight"** means Betaflight LLC, which publishes betaflight.com, and its successors and assigns.
 
+**"Repositories"** means the repositories that Betaflight uses to publish betaflight.com.
+
 **"You"** means the person who agrees to this agreement. If you make a contribution as part of your work, "You" also includes your employer (see section 6).
 
-**"Contribution"** means any work that You submit to Betaflight for the betaflight.com repository or website. This includes text, images, video, data, code and other material, and changes to existing material. You submit a Contribution when You open or update a pull request, push a commit, or make a suggestion in a review. This includes work that You submitted before You agreed to this agreement.
+**"Contribution"** means any work that You submit to Betaflight for the Repositories or the betaflight.com website. This includes text, images, video, data, code and other material, and changes to existing material. You submit a Contribution when You open or update a pull request, push a commit, or make a suggestion in a review. This includes work that You submitted before You agreed to this agreement.
 
 ## 2. You keep your copyright
 
@@ -26,7 +28,7 @@ Betaflight can sublicense these rights. Betaflight can publish Your Contribution
 
 ## 4. Content licensed under the GPL
 
-Some content in this repository is licensed under the GNU General Public License version 3.0 (see [LICENSE.md](LICENSE.md)). If Your Contribution changes that content, You also license that change under the GNU General Public License version 3.0.
+Some content in the Repositories is licensed under the GNU General Public License version 3.0 (see the LICENSE.md file in each repository). If Your Contribution changes that content, You also license that change under the GNU General Public License version 3.0.
 
 ## 5. No licence to other persons
 
@@ -59,4 +61,4 @@ You give Your Contributions "as is", without warranty of any kind. Betaflight do
 
 ## 10. Changes in your situation
 
-If You learn that a statement in this agreement is no longer correct for a Contribution, tell Betaflight in an issue in this repository.
+If You learn that a statement in this agreement is no longer correct for a Contribution, tell Betaflight in [an issue in the betaflight-docs repository](https://github.com/betaflight/betaflight-docs/issues).
