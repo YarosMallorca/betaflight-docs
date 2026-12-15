@@ -95,7 +95,7 @@ voltage chart vs remaining capacity.
 
 # PID
 
-![PID animation](https://github.com/bw1129/PIDtoolbox/raw/master/images/PID_Compensation_Animated.gif)
+![Animation of a PID controller bringing a process to its setpoint as the P, I and D gains are raised in turn](/img/pid-compensation-animated.gif)
 
 - **P** = The Present (proportional)
 - **I** = The Past (integral)
@@ -591,9 +591,6 @@ never get up to 100% Throttle
 
 ## Blackbox Viewer
 
-Use UAV-Tech's JSON File to have the most important views available
-https://drive.google.com/drive/folders/1hWgcADCI3Aa4XLUiGsGQbPHxdkE94taP
-
 1. Holistic Flight performance
 2. PID Operations
 3. Prop wash eval. \*
@@ -700,7 +697,7 @@ D-term always works against P-term:
 
 ## PID Toolbox
 
-https://github.com/bw1129/PIDtoolbox/wiki/PIDtoolbox-user-guide
+[PIDtoolbox](https://pidtoolbox.com) analyses Blackbox logs in the browser, with step response, noise spectra and filter and PID simulators.
 
 PID-error = Setpoint - Gyro
 
