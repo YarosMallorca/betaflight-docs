@@ -14,7 +14,7 @@ To check your changes locally, read **[README.md](/README.md)**.
 
 ## Docs
 
-For writing docs you should the MDX reference on the docusaurus page [MDX Reference](https://docusaurus.io/docs/markdown-features/react).
+For writing docs, read the [MDX Reference](https://docusaurus.io/docs/markdown-features/react).
 This is a really powerful feature!
 
-You can look in the current docs for examples to get a idea of what can be done.
+Look at the current docs for examples of what can be done.
