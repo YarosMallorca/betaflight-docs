@@ -49,7 +49,7 @@ jobs:
           read -r pr author labelled < <(gh api "repos/${GITHUB_REPOSITORY}/pulls?state=open&per_page=100" --paginate |
             jq -rs --arg sha "$HEAD_SHA" --arg repo "$HEAD_REPO" \
               'add | map(select(.head.sha == $sha and .head.repo.full_name == $repo))[0] // empty |
-               "\(.number) \(.user.login) \(any(.labels[]; .name == "Preview"))"')
+               "\(.number) \(.user.login) \(any(.labels[]; .name == "Preview"))"') || true
           if [ -z "$pr" ]; then
             echo "::notice::No open pull request has ${HEAD_SHA} as its head"
             exit 0
