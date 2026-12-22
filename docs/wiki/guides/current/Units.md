@@ -27,7 +27,7 @@ Note: Configuration is done in cli with `set osd_units = <UNIT>` or in the OSD t
 
 | Element | Imperial   | Metric  | British |
 | ------- | ---------- | ------- | ------- |
-| HDOP    | Fahrenheit | Celcius | Celcius |
+| PDOP    | Fahrenheit | Celcius | Celcius |
 
 The FrSky hub telemetry setting can be changed in cli by `set frsky_unit = <UNIT>`.
 For example `set frsky_unit = METRIC`
