@@ -37,8 +37,9 @@ jobs:
         env:
           GH_TOKEN: ${{ steps.docs-token.outputs.token }}
           ACTOR: ${{ github.event.workflow_run.triggering_actor.login }}
+          HEAD_OWNER: ${{ github.event.workflow_run.head_repository.owner.login }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
           HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
-          HEAD_REPO: ${{ github.event.workflow_run.head_repository.full_name }}
         run: |
           writer() {
             case "$(gh api "repos/${GITHUB_REPOSITORY}/collaborators/$1/permission" --jq .permission 2>/dev/null)" in
@@ -46,12 +47,12 @@ jobs:
               *) return 1 ;;
             esac
           }
-          read -r pr author labelled < <(gh api "repos/${GITHUB_REPOSITORY}/pulls?state=open&per_page=100" --paginate |
-            jq -rs --arg sha "$HEAD_SHA" --arg repo "$HEAD_REPO" \
-              'add | map(select(.head.sha == $sha and .head.repo.full_name == $repo))[0] // empty |
-               "\(.number) \(.user.login) \(any(.labels[]; .name == "Preview"))"') || true
+          match=$(gh api -X GET "repos/${GITHUB_REPOSITORY}/pulls" -f state=open -f head="${HEAD_OWNER}:${HEAD_BRANCH}" |
+            jq -r --arg sha "$HEAD_SHA" 'map(select(.head.sha == $sha)) |
+              if length == 1 then .[0] | "\(.number) \(.user.login) \(any(.labels[]; .name == "Preview"))" else empty end')
+          read -r pr author labelled <<< "$match"
           if [ -z "$pr" ]; then
-            echo "::notice::No open pull request has ${HEAD_SHA} as its head"
+            echo "::notice::No single open pull request has ${HEAD_OWNER}:${HEAD_BRANCH} at ${HEAD_SHA} as its head"
             exit 0
           fi
           if [ "$labelled" = true ]; then
